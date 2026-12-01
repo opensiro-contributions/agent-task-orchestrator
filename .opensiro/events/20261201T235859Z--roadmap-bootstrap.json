@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "20261201T235859Z--roadmap-bootstrap",
+  "recorded_at": "2026-12-01T23:58:59Z",
+  "actor": "OpenSiro AI executor",
+  "kind": "DECISION",
+  "case_id": "team-model-adaptation-20261202",
+  "decision": "INITIAL_BOOTSTRAP_DORMANT_PAUSE",
+  "evidence_urls": [
+    "https://github.com/opensiro/upstream/blob/6281adbff6ba8303f9b17db55c7166e02ac21bf6/PROTOCOL.md",
+    "https://github.com/Aias00/agent-task-orchestrator/commit/ead9e1b1a113c9e48a2446d3d002f2abfde4e664"
+  ],
+  "next_action": "Owner RESUME; verify history and exact public payload before approval."
+}
