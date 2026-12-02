@@ -5,58 +5,62 @@
 **DRAFT — NOT PUBLISHED** · PLAN_ONLY; NOT_RUN.
 
 ## 1. Function-specific construction boundary and methodology checks
-**Source and mode boundary:** [original HEAD](https://github.com/Aias00/agent-task-orchestrator/commit/ead9e1b1a113c9e48a2446d3d002f2abfde4e664), project-facing Go orchestration with local/cluster team workbench; Python compatibility and upstream organization excluded.
+**Source and mode boundary:** [current original HEAD](https://github.com/Aias00/agent-task-orchestrator/commit/7c6a007522edd2c05b8b09bb7eb1cf6b84a25b04), project-facing primary Go service, parent DAG and team workbench; legacy Python compatibility and upstream organization excluded.
 **Target transition:** S4=P -> S4=C
-**Six-function dependencies (S1/S2/S3/S3*/S4/S5):** Use six dispositions in roadmap.md: S3 freeze and S3* checks return operational outcome, S5 admin retains grants, S1/S2 unchanged.
-**Function witness:** External model qualification changes or future workload requirements; actor decides model revision for subsequent delivery, not current retry. Human manager currently decides.
-**Counterfactual owner test:** Without composed actor, diagnostics/preview and enforcement remain but human still chooses future model.
+Add C while preserving the existing P mode; expected post-implementation state C(P).
+**Six-function dependencies (S1/S2/S3/S3*/S4/S5):** Use roadmap.md dispositions: S1=A and S2=C unchanged; S3=C(P) supplies current control; S3*=A supplies independent review; S4 adds future adaptation; S5=P retains human identity/grant authority.
+**Function witness:** External/future changes in provider/model capability, availability, cost, security or task requirements create adaptation options. A controller chooses among finite approved TeamAgent refs for later dispatch; the actual later outcome must return to the adaptation decision. No in-run model switch.
+**Counterfactual owner test:** Without a composed adaptation actor, TeamResources, TeamPlacement, dispatch freeze and ProjectInsights remain; human manager still owns prospective adaptation. Existing per-dispatch selection is not itself an S4 policy/feedback loop.
 **Possible methodological negative control:** Single permitted model supplies no discretionary S4 choice; S5 human grant ownership remains.
 **Contributor / maintainer priorities:** NOT_STATED.
 
 ## 2. Source-pinned baseline and parallel native Track A / on-top Track B
-**Original native workflow:** Human manager updates model through [SaveTeamResource](https://github.com/Aias00/agent-task-orchestrator/blob/ead9e1b1a113c9e48a2446d3d002f2abfde4e664/internal/application/team_resources.go); PreviewTeamAgent filters nodes; dispatch uses TeamRef and applyTeamAgent freezes model in [team_placement.go](https://github.com/Aias00/agent-task-orchestrator/blob/ead9e1b1a113c9e48a2446d3d002f2abfde4e664/internal/application/team_placement.go).
-**Closest existing solution:** Manual manager revision then explicit future selection; deterministic current placement. provider/team.go, doctor.go and dsh_capabilities.go distinguish diagnosis from qualification.
-**Relevant original Issues/PRs:** bounded original state-all listings empty; no competing diff; bounded fork/archive scan and native search found no matching publication or competing Issue/PR.
+**Original native workflow:** Human-only [SaveTeamResource](https://github.com/Aias00/agent-task-orchestrator/blob/7c6a007522edd2c05b8b09bb7eb1cf6b84a25b04/internal/application/team_resources.go); ServicePrincipal may be ProjectMember and TeamAgent User; [TeamPlacement](https://github.com/Aias00/agent-task-orchestrator/blob/7c6a007522edd2c05b8b09bb7eb1cf6b84a25b04/internal/application/team_placement.go) accepts explicit TeamRef or deterministic role selection; [QueueIssueDispatch](https://github.com/Aias00/agent-task-orchestrator/blob/7c6a007522edd2c05b8b09bb7eb1cf6b84a25b04/internal/application/project_dispatch.go) freezes Provider/Model/TeamRef/node; [ProjectInsights](https://github.com/Aias00/agent-task-orchestrator/blob/7c6a007522edd2c05b8b09bb7eb1cf6b84a25b04/internal/transport/gateway/insights.go) exposes general run/usage/failure/capacity evidence.
+**Closest existing solution:** A developer-composed controller can select a permitted TeamRef for each future dispatch and keep its own adaptation history. Human manager edits to TeamAgent model remain a parent mode. The current qwenpaw-reference-design.md excludes in-run model switching and defers an advisor pending demand.
+**Relevant original Issues/PRs:** Authenticated bounded original Issue/PR searches and named archive/fork ledgers found no matching proposal; archive inventory remains incomplete, so no global novelty claim.
 | Required C link | Track A | Track B | Falsifier |
 | --- | --- | --- | --- |
-| Evidence/options | DoctorReport, preview, DSH host acceptance | qualified allowed model aliases and outcomes | only current placement |
-| Decision | Human-only SaveTeamResource | opt-in model-only grant to composed actor | broad admin or human impersonation |
-| Future effect | TeamRef revision, bound dispatch | opt-in revision before freeze and correlated outcome | no actual consumption |
-**On-top distinctness:** Advisory-only cannot close choice; per-task fallback is inside-and-now; scoped future revision can close S4.
-**Source ambiguity / rights blockers:** No provider tests or measured demand; ACTIVE/ALLOW after owner RESUME; exact approval-time history/payload gates pending.
+| Evidence/options | Generic ProjectInsights and task/run evidence | Policy binds external signal, evidence and finite options | Existing APIs already close the loop |
+| Decision | ServicePrincipal can choose permitted TeamRef per dispatch | Controller decision is explicit, policy-bound and attributable | No prospective owner |
+| Future effect | Frozen dispatch binds TeamRef/model | Immutable receipt binds exact later dispatch | No durable future consumption |
+| Feedback | General run/failure/usage and task evidence | Outcome linked to original adaptation decision | Outcome cannot be correlated |
+**On-top distinctness:** Per-dispatch TeamAgent selection is task placement; role-only selection is deterministic routing. The proposed delta is a function-specific outside-and-then policy/decision/feedback contract, not resource mutation or runtime fallback.
+**Source ambiguity / rights blockers:** No dedicated TeamAdaptationPolicy or S4 decision/outcome receipt found in current Go source. The latest 7c6a007 commit is tooling/CI cleanup and leaves the relevant TeamAgent/dispatch/insights Go seams unchanged. ServicePrincipal resource writes remain forbidden. No empirical demand or native test evidence; ACTIVE/ALLOW and authenticated exact history/payload gates required.
 
 ## 3. Minimal complete S4 first-party C construction
-**Required property:** Developer composes autonomous decision owner; host enforces finite options and grant, applies durable later-operation change and returns feedback.
+**Required property:** Developer composes the autonomous external/future decision owner; ATO exposes and enforces a finite policy/choice/feedback contract that connects the decision to subsequent operation. The policy records evidence/options and the exact later dispatch/outcome without mutating TeamAgent resources.
 | Component | Existing source | Proposed delta |
 | --- | --- | --- |
-| evidence | provider/doctor.go, team.go, application/team_placement.go | resource/grant revision, qualified aliases per node and observation epoch, projected outcomes |
-| revision | application/team_resources.go, ports/team.go | dedicated scoped operation, validate current principal/grant, allowlist, qualification, expected revision and non-model equality; append revision and receipt atomically |
-| future dispatch | application/team_placement.go, docs/go/team-workflow.md | opt-in binding resolves accepted revision before freeze; recheck current grants; persist model and revision with dispatch and outcomes |
-**Architectural C-sufficiency argument:** Compose model selection through first-party ports. Reuse validation, placement and product evidence; never impersonate HumanPrincipal. Dedicated operation changes only model field for named resource and rejects stale/revoked/unqualified choices. Explicit opt-in future binding; existing pinned TeamRefs remain immutable. Actor receives outcome of actual later tasks to assess further future options.
-**Explicit non-goals:** No provider install, credential handling, new provider/role/protocol, sandbox weakening, acceptance override, S5 transfer or running-task change.
-**Implementation dependency graph:** admin envelope and qualified option snapshot -> revision CAS -> future binding and feedback -> native acceptance.
+| Authority envelope | ProjectAdmin, ProjectMember, TeamAgent.Users, human-only SaveTeamResource | Admin-owned finite TeamAgent ref/model allowlist and opt-in policy revision; no resource mutation |
+| External/future evidence | ProjectInsights, task/run/check/review evidence | Policy-scoped signal/evidence references and option snapshot |
+| Decision | TeamPlacement.Agent explicit TeamRef | S4 decision receipt with chosen ref/model, rationale, policy revision and evidence digest |
+| Future dispatch | QueueIssueDispatch and frozen BoundTeamAgent | Exact decision-to-dispatch link after current grant/revision/qualification recheck |
+| Feedback | General ProjectInsights and task evidence | Outcome receipt linked to decision for next adaptation cycle |
+**Architectural C-sufficiency argument:** The proposed primitive is S4-specific because it binds external/future distinctions, adaptation options, the decisive choice, a later dispatch and returned outcome. The developer supplies the autonomous actor and adaptation policy. ATO enforces a finite human-approved candidate set and records exact dispatch/outcome evidence. The existing P mode remains separately selectable, yielding C(P) if both modes ship. If existing APIs plus an external controller already provide equivalent durable closure, no new API is justified.
+**Explicit non-goals:** No ServicePrincipal SaveTeamResource/write permission; no provider installation, credentials, grant/membership changes, role/protocol/capability changes, sandbox weakening, active/pinned task mutation, in-run switch/fallback, acceptance override or S5 transfer.
+**Implementation dependency graph:** Admin-owned allowlist and policy -> external/future signal and options -> composed controller decision receipt -> current-grant/revision/model revalidation -> future dispatch freeze -> linked run/check/review/acceptance outcome -> next adaptation cycle.
 
 ## 4. Priorities, optional alternative and stopping rules
-**P0 and P1:** Canonical receipt owns priorities. Bounded model decision plus required authority/evidence/revision/binding closure.
+**P0 and P1:** P0 policy/decision/outcome contract; P1 allowlist, qualification, stale/revoked checks, future-only binding and attribution, as recorded in roadmap.md.
 **P2:** NONE.
-**Alternative path:** Manual manager revision or advisory-only where admin chooses not to delegate.
-**Stop:** No lawful option diversity, no legitimate grant, equivalent C already shipped, or later feedback cannot be correlated.
+**Alternative path:** External controller uses existing TeamResources/TeamPlacement/QueueIssueDispatch/ProjectInsights with its own durable store; documentation/example only if sufficient.
+**Stop:** Existing APIs already provide equivalent S4 closure; no external/future demand; only one qualified option; no reliable outcome link; no measured improvement; or any proposal requires expanding S5 or resource-write authority.
 
 ## 5. Future source-native acceptance — derive tests, do not copy a matrix
-**Native test commands and entry points:** [AGENTS](https://github.com/Aias00/agent-task-orchestrator/blob/ead9e1b1a113c9e48a2446d3d002f2abfde4e664/AGENTS.md): go vet ./...; go test -race -count=1 ./...; synthetic temporary ATO_HOME/CODEX_HOME only. Extend application/team_workflow_test.go and integrationtests/team_workflow_test.go. NOT_RUN.
-**Positive functional closure:** Two qualified model aliases, composed actor makes prospective evidence-based selection, revision advances, opted-in later task dispatch records model/ref and correlated check outcome.
-**Independent alternative (where applicable):** same evidence, different developer policy can lawfully choose alternate alias; absent actor no automatic model update.
-**Negative authority and compatibility (where applicable):** missing/revoked grant, stale revision/evidence, unqualified alias, attempted role/provider/sandbox/grant mutation; active and pinned tasks unchanged. Current placement still rejects unavailable node.
-**Matched native alternative:** Same synthetic evidence and future tasks with manual SaveTeamResource and explicit TeamRef; compare outcome and human effort.
+**Native test commands and entry points:** [AGENTS](https://github.com/Aias00/agent-task-orchestrator/blob/7c6a007522edd2c05b8b09bb7eb1cf6b84a25b04/AGENTS.md): go vet ./...; ATO_INTEGRATION_GIT=1 sh scripts/run_go_tests.sh -race; use temporary HOME, ATO_HOME and CODEX_HOME with synthetic fixtures. Candidate extensions: internal/application/team_workflow_test.go and internal/integrationtests/team_workflow_test.go. NOT_RUN.
+**Positive functional closure:** Two qualified TeamAgent refs; future signal changes; controller chooses within allowlist; policy decision receipt persists; later dispatch consumes exact ref/model; actual task/check/review/acceptance outcome links back.
+**Independent alternative (where applicable):** Under the same signal/task evidence, two developer policies may choose different permitted refs; no actor leaves current human/manual selection unchanged.
+**Negative authority and compatibility (where applicable):** Missing/revoked User grant, stale policy/resource revision, unqualified model, unavailable node, altered grant, attempted resource write, unsupported scope or already frozen task cannot change authority or active work. No silent fallback.
+**Matched native alternative:** Compare with human manager revision, deterministic role-based selection and external controller using existing APIs; measure quality/acceptance, failures, cost, latency, selection accuracy, human interventions and audit overhead.
 
 ## 6. Proposal verdict, falsification, evidence ownership and handoff
 **Proposal-stage decision:** GO
 **Research disposition:** NEEDS_EVIDENCE
-**Primary falsifier:** no legitimate autonomous model choice, no future consumption or returned evidence, existing equivalent path.
+**Primary falsifier:** Existing APIs already close a durable S4 loop; no meaningful demand; no reliable future dispatch/outcome correlation; or no benefit over the matched native alternative.
 **Validation state:** NOT_RUN
 **Ownership of truth:** Profile owns semantics, Skills methodology, Index assessment, original implementation/adoption; roadmap.md owns case.
-**Cost status:** NOT_MEASURED.
-**Next permitted action:** complete history and exact payload validation before proposing any public Issue.
+**Cost status:** NOT_MEASURED
+**Next permitted action:** Finish authenticated history reconciliation and exact payload validation, then present the complete Issue for separate owner approval. No POST before that approval.
 **Human backlink:** [issue.md](issue.md).
 **case receipt:** [roadmap.md](roadmap.md).
-**AI disclosure:** Prepared with AI assistance; no native tests or human technical review.
+**AI disclosure:** Prepared with AI assistance; no native tests, runtime/provider validation, independent human review, adoption or measured benefit is claimed.
