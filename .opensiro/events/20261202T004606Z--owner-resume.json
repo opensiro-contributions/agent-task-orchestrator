@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "20261202T004606Z--owner-resume",
+  "recorded_at": "2026-12-02T00:46:06Z",
+  "actor": "OpenSiro owner via explicit current-conversation RESUME; recorded by AI executor",
+  "kind": "DECISION",
+  "case_id": "team-model-adaptation-20261202",
+  "decision": "RESUME",
+  "previous_attention": "DORMANT",
+  "previous_owner_control": "PAUSE",
+  "attention": "ACTIVE",
+  "owner_control": "ALLOW",
+  "evidence_urls": [
+    "https://github.com/opensiro-contributions/agent-task-orchestrator/commit/63a62849a48d15e31a5077a436ab80d949bd21e2"
+  ],
+  "next_action": "Prepare and validate exact original Issue; no publication without separate approval."
+}
