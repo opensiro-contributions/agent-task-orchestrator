@@ -11,7 +11,7 @@
 ## 1. Why Opensiro and central accepted VSM assessment
 Opensiro explores reusable VSM-informed construction paths to reduce total harness engineering cost; a hypothesis, not proven savings.
 ACCEPTED HISTORICAL INDEX: [ATO assessment](https://github.com/opensiro/vsm-harness-index/blob/790a0237f4e95e700654a6dd122ea00b7879a599/assessments/at/ato.md), reviewed 2026-12-01 at 08d7cfa33d8400da2c56406cd1f5f3d93c221bc0, Profile 0.2.4 / Methodology 0.3.8. S1=A · S2=C · S3=C(P) · S3*=A · S4=P · S5=P. Ownership categories, not quality ranks: A autonomous owner, C developer-composed autonomous owner, P parent-governed, C(P) separate parent mode.
-**Repository-wide audit:** [Go HEAD](https://github.com/Aias00/agent-task-orchestrator/commit/ead9e1b1a113c9e48a2446d3d002f2abfde4e664), project service, parent DAG, runtime, native workers/reviewers, adapters, project policies, persistence, transports, docs and CI; legacy Python excluded. Static targeted review; one commit ahead.
+**Repository-wide audit:** [Go HEAD](https://github.com/Aias00/agent-task-orchestrator/commit/ead9e1b1a113c9e48a2446d3d002f2abfde4e664), project service, parent DAG, runtime, native workers/reviewers, adapters, project policies, persistence, transports, docs and CI; legacy Python excluded. Static targeted review; historical research pin one commit ahead; publication HEAD 8ceb9afa4240168d17e84135dc9e7efa1d369f14 adds task maintenance/chat commands, no team adaptation seam change.
 
 | Function / plain-language role | Historical Index state | Current owner / closure | Priority |
 | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ ACCEPTED HISTORICAL INDEX: [ATO assessment](https://github.com/opensiro/vsm-harn
 **Architectural sufficiency argument:** Versioned resources, doctor diagnostics, preview, permission checks and frozen binding exist. Missing function-specific grant, choice, future revision consumption and feedback.
 
 ## 3. Existing native work versus missing construction
-**Track A — native coverage:** [SaveTeamResource](https://github.com/Aias00/agent-task-orchestrator/blob/ead9e1b1a113c9e48a2446d3d002f2abfde4e664/internal/application/team_resources.go) requires human principal; team_placement.go freezes selected revision, provider doctor.go supplies diagnostics. State-all original Issue/PR listings empty within checked scope.
+**Track A — native coverage:** [SaveTeamResource](https://github.com/Aias00/agent-task-orchestrator/blob/ead9e1b1a113c9e48a2446d3d002f2abfde4e664/internal/application/team_resources.go) requires human principal; team_placement.go freezes selected revision, provider doctor.go supplies diagnostics. Bounded original Issue/PR and archive/fork publication search found no matching discussion; not global novelty proof.
 **Track B — independent on-top C construction:** Dedicated model-only operation with explicit admin grant, qualified options, expected revision, actual future-dispatch binding and returned receipt/outcome.
 | C requirement | Native A | Missing B |
 | --- | --- | --- |
@@ -68,5 +68,5 @@ NOT_MEASURED. Compare manual versus composed choice with matched future tasks; c
 **Research disposition:** NEEDS_EVIDENCE
 **Decision reason / next permitted step:** Source-grounded optional hypothesis; native tests and demand not established. No implementation or publication before gates.
 **Agent/developer handoff:** [constructor-sufficiency.md](constructor-sufficiency.md) and [roadmap.md](roadmap.md).
-**Rights and publication:** MIT; no tracked CLA/DCO or native issue template found in filename scan; original Issues enabled, fork Issues disabled. Initial DORMANT/PAUSE. No public Issue, comment, PR, code change or new authority.
+**Rights and publication:** MIT; no tracked CLA/DCO or native issue template found in filename scan; original Issues enabled, fork Issues disabled. ACTIVE/ALLOW per owner RESUME. No public Issue, comment, PR, code change or new authority.
 **AI disclosure:** Prepared with AI assistance; tests and independent human review not performed.

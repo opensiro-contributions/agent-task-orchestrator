@@ -16,14 +16,14 @@
 ## 2. Source-pinned baseline and parallel native Track A / on-top Track B
 **Original native workflow:** Human manager updates model through [SaveTeamResource](https://github.com/Aias00/agent-task-orchestrator/blob/ead9e1b1a113c9e48a2446d3d002f2abfde4e664/internal/application/team_resources.go); PreviewTeamAgent filters nodes; dispatch uses TeamRef and applyTeamAgent freezes model in [team_placement.go](https://github.com/Aias00/agent-task-orchestrator/blob/ead9e1b1a113c9e48a2446d3d002f2abfde4e664/internal/application/team_placement.go).
 **Closest existing solution:** Manual manager revision then explicit future selection; deterministic current placement. provider/team.go, doctor.go and dsh_capabilities.go distinguish diagnosis from qualification.
-**Relevant original Issues/PRs:** bounded original state-all listings empty; no competing diff; historical OpenSiro scan not verified.
+**Relevant original Issues/PRs:** bounded original state-all listings empty; no competing diff; bounded fork/archive scan and native search found no matching publication or competing Issue/PR.
 | Required C link | Track A | Track B | Falsifier |
 | --- | --- | --- | --- |
 | Evidence/options | DoctorReport, preview, DSH host acceptance | qualified allowed model aliases and outcomes | only current placement |
 | Decision | Human-only SaveTeamResource | opt-in model-only grant to composed actor | broad admin or human impersonation |
 | Future effect | TeamRef revision, bound dispatch | opt-in revision before freeze and correlated outcome | no actual consumption |
 **On-top distinctness:** Advisory-only cannot close choice; per-task fallback is inside-and-now; scoped future revision can close S4.
-**Source ambiguity / rights blockers:** No provider tests or measured demand; initial PAUSE prevents further effectful work; publication history unverified.
+**Source ambiguity / rights blockers:** No provider tests or measured demand; ACTIVE/ALLOW after owner RESUME; exact approval-time history/payload gates pending.
 
 ## 3. Minimal complete S4 first-party C construction
 **Required property:** Developer composes autonomous decision owner; host enforces finite options and grant, applies durable later-operation change and returns feedback.
@@ -56,7 +56,7 @@
 **Validation state:** NOT_RUN
 **Ownership of truth:** Profile owns semantics, Skills methodology, Index assessment, original implementation/adoption; roadmap.md owns case.
 **Cost status:** NOT_MEASURED.
-**Next permitted action:** owner RESUME; complete history and exact payload validation before proposing any public Issue.
+**Next permitted action:** complete history and exact payload validation before proposing any public Issue.
 **Human backlink:** [issue.md](issue.md).
 **case receipt:** [roadmap.md](roadmap.md).
 **AI disclosure:** Prepared with AI assistance; no native tests or human technical review.
