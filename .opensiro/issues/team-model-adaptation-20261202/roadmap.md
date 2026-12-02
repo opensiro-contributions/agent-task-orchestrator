@@ -3,7 +3,7 @@
 ## Identity and pins
 - Receipt contract: proposal-gate
 - Original repository: Aias00/agent-task-orchestrator
-- Original HEAD: 7c6a007522edd2c05b8b09bb7eb1cf6b84a25b04
+- Original HEAD: c9bbd8263a77c9bb7f14e02f27b96da9329e53c4
 - Observed at: 2026-12-02
 - Accepted Index assessment: https://github.com/opensiro/vsm-harness-index/blob/790a0237f4e95e700654a6dd122ea00b7879a599/assessments/at/ato.md
 - Accepted assessment blob SHA: 3bae8f3606c80fa170e19bf0dd882b74fd6cae66
@@ -14,8 +14,8 @@
 - Accepted Profile version: 0.2.4
 - Accepted Methodology version: 0.3.8
 - Profile and Skills: accepted Profile 0.2.4 / Methodology 0.3.8; current Profile main 12c23de53b039bc01fba92c9f837498b0cb1e6f3 and Skills main e83aba26f4be61c0a441ec269e7d4a26f9ad4366 (assess-vsm-harness 0.3.9, same Profile semantics and positive threshold); current Upstream main 6281adbff6ba8303f9b17db55c7166e02ac21bf6 (v0.18.3).
-- Freshness: current original HEAD 7c6a007522edd2c05b8b09bb7eb1cf6b84a25b04 is 250 commits ahead of accepted review ref 08d7cfa33d8400da2c56406cd1f5f3d93c221bc0. Targeted current-source recheck covers TeamAgent resource ownership, ServicePrincipal reachability, TeamResources visibility, TeamPlacement, QueueIssueDispatch, ProjectInsights and model-routing design. Latest 7c6a007 commit removes Python tooling/CI only; no diff in the S4-relevant Go seams. Historical Index vector remains pinned and is not silently regraded.
-- Repository-wide source map: https://github.com/Aias00/agent-task-orchestrator/tree/7c6a007522edd2c05b8b09bb7eb1cf6b84a25b04 — primary Go runtime/worker/review, parent engine/control, project/team resources and placement, dispatch, insights, provider doctor/capabilities, REST/MCP/CLI auth, SQLite/Postgres, workbench and docs; legacy Python compatibility excluded. Targeted static source review; no provider/runtime execution.
+- Freshness: current original HEAD c9bbd8263a77c9bb7f14e02f27b96da9329e53c4 is 265 commits ahead of accepted review ref 08d7cfa33d8400da2c56406cd1f5f3d93c221bc0. Targeted current-source recheck covers TeamAgent resource ownership, ServicePrincipal reachability, TeamResources visibility, TeamPlacement, QueueIssueDispatch, ProjectInsights and model-routing design. The 15 subsequent commits add acceptance provenance, quota recovery, progress notifications and operational hardening; TeamAgent/dispatch/insights/auth seams are unchanged. Quota recovery preserves account/provider/model binding, not prospective model adaptation. Historical Index vector remains pinned and is not silently regraded.
+- Repository-wide source map: https://github.com/Aias00/agent-task-orchestrator/tree/c9bbd8263a77c9bb7f14e02f27b96da9329e53c4 — primary Go runtime/worker/review, parent engine/control, project/team resources and placement, dispatch, insights, provider doctor/capabilities, REST/MCP/CLI auth, SQLite/Postgres, workbench and docs; legacy Python compatibility excluded. Targeted static source review; no provider/runtime execution.
 - Target transition: S4=P -> S4=C
 - Proposed C construction: Optional first-party S4 policy/decision receipt linking external/future signals, allowed TeamAgent options, composed controller choice, exact future dispatch, and returned outcome. Add C while preserving the existing P mode; expected post-implementation state is C(P).
 - C sufficiency falsifier: Existing ServicePrincipal + TeamResources + TeamPlacement + QueueIssueDispatch + ProjectInsights composition already closes a sufficiently durable external/future adaptation loop; or no demand, no reliable outcome correlation, or no improvement over the native alternative.
@@ -34,6 +34,8 @@ Current source-backed native path:
 - The current qwenpaw-reference-design.md explicitly excludes in-run automatic model switching and defers a read-only advisor until demand is demonstrated. This proposal is optional and future-dispatch-only.
 - No TeamAdaptationPolicy, S4 decision receipt or model-adaptation outcome-link contract was found in the current Go source.
 - Bounded publication discovery on 2026-12-02 found no matching original Issue/PR or prior OpenSiro publication and no search errors. Archive ledgers at 5e641ec9401b40800080791b2e490491522b1734 were CHECKED_BOUNDED; historical inventory is incomplete and this is not global novelty proof.
+
+- The new [provider quota recovery](https://github.com/Aias00/agent-task-orchestrator/blob/c9bbd8263a77c9bb7f14e02f27b96da9329e53c4/internal/provider/quota.go) requires the same account/provider/model binding for resumption; it is not prospective selection among models for later tasks.
 
 ## Parallel contribution-on-top review
 - Evaluation object: Optional S4 policy and receipt for evidence-backed adaptation of future TeamAgent dispatches.
@@ -86,11 +88,11 @@ No Profile/Skills change indicated. Preserve the accepted historical assessment 
 - External issue: DRAFT — NOT PUBLISHED
 - Next action: Complete authenticated history reconciliation and exact title/body validation; then present the complete Issue for separate owner approval. Do not POST before that approval.
 
-- Publication review source HEAD: 7c6a007522edd2c05b8b09bb7eb1cf6b84a25b04
+- Publication review source HEAD: c9bbd8263a77c9bb7f14e02f27b96da9329e53c4
 - Publication review action: original_issue
 - Publication review destination: https://github.com/Aias00/agent-task-orchestrator
 - Publication review title SHA256: 9189f078c3bd48592b9ece62af5f2895413aa39c5aa480071fa6a40274b178a4
-- Publication review body SHA256: 6a4b07a425dfd499b34926062a269cb7558eeb63ad5eafcf58918b217827371d
-- Publication review history SHA256: 74eec7793f5ddc0a4c6af0ff7062f5a91c4b1a2ebc7b254ffc540cea8b03d154
+- Publication review body SHA256: e229d144b817f5cb1aee16cba82dd1628f5d1f6802c96622ed7b06dc4edc05c6
+- Publication review history SHA256: a5d5094bcaa344430c412e9844048a382fadaca75ef82fc55d6f55feea533b42
 - Publication review resolution: NEW_DISTINCT_OUTCOME
-- Publication review rationale: Authenticated bounded fork/archive/native search found no matching Issue/PR or prior publication and no search errors; named archive ledgers were checked but historical inventory is not exhaustive. Current source review distinguishes per-dispatch TeamAgent selection from an S4 external/future adaptation loop; the latest original commit is tooling/CI cleanup and does not change those seams. Exact title/body and current source HEAD are bound separately. No global novelty or measured-benefit claim.
+- Publication review rationale: Authenticated bounded fork/archive/native search found no matching Issue/PR or prior publication and no search errors; named archive ledgers were checked but historical inventory is not exhaustive. Current source review distinguishes per-dispatch TeamAgent selection from an S4 external/future adaptation loop; the subsequent 15 commits do not change those seams; quota recovery preserves the existing model binding. Exact title/body and current source HEAD are bound separately. No global novelty or measured-benefit claim.
