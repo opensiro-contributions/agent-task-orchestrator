@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "20261202T161539Z--original-issue-published",
+  "recorded_at": "2026-12-02T16:17:31Z",
+  "actor": "AI executor via dev-alpha-2; xLagerFeuer publisher with explicit current-conversation owner consent",
+  "kind": "PUBLICATION_VERIFIED",
+  "case_id": "team-model-adaptation-20261202",
+  "decision": "ORIGINAL_ISSUE_PUBLISHED",
+  "original_issue_url": "https://github.com/Aias00/agent-task-orchestrator/issues/1",
+  "original_issue_id": 6749394949,
+  "approved_case_ref": "2a20204594173a53ad7c3c3e07117877fa248ce8",
+  "original_source_head": "c9bbd8263a77c9bb7f14e02f27b96da9329e53c4",
+  "title_sha256": "9189f078c3bd48592b9ece62af5f2895413aa39c5aa480071fa6a40274b178a4",
+  "body_sha256": "e229d144b817f5cb1aee16cba82dd1628f5d1f6802c96622ed7b06dc4edc05c6",
+  "evidence_urls": [
+    "https://github.com/Aias00/agent-task-orchestrator/issues/1"
+  ],
+  "next_action": "Observe maintainer feedback; no further posting without separate owner consent."
+}
