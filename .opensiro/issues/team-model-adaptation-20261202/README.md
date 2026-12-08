@@ -1,12 +1,14 @@
-# ATO — S4 adaptation for future TeamAgent dispatches
+# ATO — existing Roadmap reconciled 2026-12-08
 
-PLAN_ONLY · S4=P -> S4=C (add C, preserve P; expected C(P)) · GO / NEEDS_EVIDENCE · NOT_RUN · PUBLISHED / OPEN (verified at publication).
+PLAN_ONLY · S4=P -> S4=C(P) · GO / NEEDS_EVIDENCE · NOT_RUN. No new publication.
 
-- [issue.md](issue.md) — Human proposal and current-source explanation.
-- [constructor-sufficiency.md](constructor-sufficiency.md) — Function-specific C contract and falsifiers.
-- [roadmap.md](roadmap.md) — Canonical decision receipt and publication reconciliation.
-- [original-issue-draft.md](original-issue-draft.md) — Exact original Issue payload for owner review.
+- [roadmap.md](roadmap.md) canonical decision and fresh pins.
+- [issue.md](issue.md) Human decision.
+- [constructor-sufficiency.md](constructor-sufficiency.md) AI/developer contract.
+- [Accepted Index](https://github.com/opensiro/vsm-harness-index/blob/ac52a10a90a6a2cecc60ca17ada0c6c9d219a124/assessments/at/ato.md); [re-review](https://github.com/opensiro/vsm-harness-index/issues/3912); [merged PR](https://github.com/opensiro/vsm-harness-index/pull/3915).
+- Original source https://github.com/Aias00/agent-task-orchestrator/commit/44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5.
+- **Original Issue published:** https://github.com/Aias00/agent-task-orchestrator/issues/1 — open at 2026-12-08 readback. [Feedback](https://github.com/Aias00/agent-task-orchestrator/issues/1#issuecomment-7434787373).
+- [Prior exact case and publication history](https://github.com/opensiro-contributions/agent-task-orchestrator/blob/b86b5a25e53a0cbd8336f9b78b17c50871da97af/.opensiro/issues/team-model-adaptation-20261202/README.md). Existing original drafts, receipts and events unchanged.
+- [Publication receipt](publication-receipt.md) (historical).
 
-Owner RESUME is recorded: ACTIVE/ALLOW. Existing per-dispatch TeamAgent selection is acknowledged; the proposed delta is an S4-specific external/future decision and outcome receipt, not ServicePrincipal resource-write access. No public fork Issue, external comment, PR, product-code change, new Index grade or maintainer endorsement is claimed.
-
-**PUBLICATION VERIFIED:** https://github.com/Aias00/agent-task-orchestrator/issues/1 — original Issue #1, OPEN at readback. [Publication receipt](publication-receipt.md). The roadmap and Human/AI proposal files retain their approval-time draft markers as historical proposal evidence; this README and receipt record the subsequent external publication. Next: observe feedback; no further posting without separate approval.
+Next: Prepare a bounded native experiment only when separately authorized; no new outreach or code in this synchronization. Pilot external controller first using exact allowed TeamRef, signal/options/rationale, stable request key, accepted dispatch receipt and actual linked outcome. Add only missing native decision and return/authority link if pilot exposes it; do not grant resource write.

@@ -1,98 +1,75 @@
-# ATO — bounded S4 adaptation for future team dispatches
+# ATO — reconciled existing Roadmap
 
 ## Identity and pins
 - Receipt contract: proposal-gate
 - Original repository: Aias00/agent-task-orchestrator
-- Original HEAD: c9bbd8263a77c9bb7f14e02f27b96da9329e53c4
-- Observed at: 2026-12-02
-- Accepted Index assessment: https://github.com/opensiro/vsm-harness-index/blob/790a0237f4e95e700654a6dd122ea00b7879a599/assessments/at/ato.md
-- Accepted assessment blob SHA: 3bae8f3606c80fa170e19bf0dd882b74fd6cae66
-- Accepted review ref: 08d7cfa33d8400da2c56406cd1f5f3d93c221bc0
-- Accepted reviewed at: 2026-12-01
-- Accepted VSM vector: S1=A · S2=C · S3=C(P) · S3*=A · S4=P · S5=P
-- System in focus: One project-facing primary Go service, parent DAG and team workbench; not legacy Python compatibility, upstream engineering organization or agent internals.
+- Original HEAD: 44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5
+- Observed at: 2026-12-08
+- Accepted Index assessment: https://github.com/opensiro/vsm-harness-index/blob/ac52a10a90a6a2cecc60ca17ada0c6c9d219a124/assessments/at/ato.md
+- Accepted Index commit: ac52a10a90a6a2cecc60ca17ada0c6c9d219a124
+- Accepted assessment blob SHA: 4c25a6c4fa414b5eb87b80929ef5d74c073ab0d6
+- Accepted review ref: 44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5
+- Accepted reviewed at: 2026-12-08
 - Accepted Profile version: 0.2.4
 - Accepted Methodology version: 0.3.8
-- Profile and Skills: accepted Profile 0.2.4 / Methodology 0.3.8; current Profile main 12c23de53b039bc01fba92c9f837498b0cb1e6f3 and Skills main e83aba26f4be61c0a441ec269e7d4a26f9ad4366 (assess-vsm-harness 0.3.9, same Profile semantics and positive threshold); current Upstream main 6281adbff6ba8303f9b17db55c7166e02ac21bf6 (v0.18.3).
-- Freshness: current original HEAD c9bbd8263a77c9bb7f14e02f27b96da9329e53c4 is 265 commits ahead of accepted review ref 08d7cfa33d8400da2c56406cd1f5f3d93c221bc0. Targeted current-source recheck covers TeamAgent resource ownership, ServicePrincipal reachability, TeamResources visibility, TeamPlacement, QueueIssueDispatch, ProjectInsights and model-routing design. The 15 subsequent commits add acceptance provenance, quota recovery, progress notifications and operational hardening; TeamAgent/dispatch/insights/auth seams are unchanged. Quota recovery preserves account/provider/model binding, not prospective model adaptation. Historical Index vector remains pinned and is not silently regraded.
-- Repository-wide source map: https://github.com/Aias00/agent-task-orchestrator/tree/c9bbd8263a77c9bb7f14e02f27b96da9329e53c4 — primary Go runtime/worker/review, parent engine/control, project/team resources and placement, dispatch, insights, provider doctor/capabilities, REST/MCP/CLI auth, SQLite/Postgres, workbench and docs; legacy Python compatibility excluded. Targeted static source review; no provider/runtime execution.
-- Target transition: S4=P -> S4=C
-- Proposed C construction: Optional first-party S4 policy/decision receipt linking external/future signals, allowed TeamAgent options, composed controller choice, exact future dispatch, and returned outcome. Add C while preserving the existing P mode; expected post-implementation state is C(P).
-- C sufficiency falsifier: Existing ServicePrincipal + TeamResources + TeamPlacement + QueueIssueDispatch + ProjectInsights composition already closes a sufficiently durable external/future adaptation loop; or no demand, no reliable outcome correlation, or no improvement over the native alternative.
+- Accepted VSM vector: S1=A · S2=C · S3=C(P) · S3*=A · S4=P · S5=P
+- Assessment freshness source HEAD: 44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5
+- Assessment source relevance: NO_MATERIAL_DRIFT
+- Assessment source evidence: Same pinned assessed source https://github.com/Aias00/agent-task-orchestrator/commit/44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5 (current default HEAD 44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5); no intervening source change.
+- System in focus: One project-facing primary Go service, parent DAG and team workbench; not legacy Python compatibility, upstream engineering organization or agent internals.
+- Repository-wide source map: Scope-preserving synchronization against accepted six-function assessment https://github.com/opensiro/vsm-harness-index/blob/ac52a10a90a6a2cecc60ca17ada0c6c9d219a124/assessments/at/ato.md; source-native targeted recheck of ownership and original feedback, not a fresh exhaustive whole-repository search. Original source at https://github.com/Aias00/agent-task-orchestrator/tree/44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5; relevant paths [internal/application/team_resources.go](https://github.com/Aias00/agent-task-orchestrator/blob/44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5/internal/application/team_resources.go); [internal/application/team_placement.go](https://github.com/Aias00/agent-task-orchestrator/blob/44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5/internal/application/team_placement.go); [internal/application/project_dispatch.go](https://github.com/Aias00/agent-task-orchestrator/blob/44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5/internal/application/project_dispatch.go); [internal/runtime/executor.go](https://github.com/Aias00/agent-task-orchestrator/blob/44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5/internal/runtime/executor.go); [internal/runtime/review.go](https://github.com/Aias00/agent-task-orchestrator/blob/44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5/internal/runtime/review.go); [internal/application/projects.go](https://github.com/Aias00/agent-task-orchestrator/blob/44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5/internal/application/projects.go); [docs/mcp-controller.md](https://github.com/Aias00/agent-task-orchestrator/blob/44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5/docs/mcp-controller.md). Prior source survey retained via https://github.com/opensiro-contributions/agent-task-orchestrator/blob/b86b5a25e53a0cbd8336f9b78b17c50871da97af/.opensiro/issues/team-model-adaptation-20261202/roadmap.md.
 
 ## Rights and authority
-MIT license at current HEAD. Original Issues enabled; Discussions disabled. Current tree scan found no native Issue template, CONTRIBUTING, CLA or DCO file; this does not prove no external policy. Working fork opensiro-contributions/agent-task-orchestrator verified parent/push/admin; metadata writes remain fork-local on opensiro/meta. Fork owner state ACTIVE/ALLOW was recorded at 3523b856b7ac5f2a286c92b09a20fd1261d09f8f and confirmed by readback. No original Issue, comment, PR, product-code change or new authority has been created.
+MIT per current original repository metadata; exact parent and push permission verified; ACTIVE/ALLOW at meta b86b5a25e53a0cbd8336f9b78b17c50871da97af. Prior contributor/formality review is historical; no current public consent or implementation authorization sought. No change to product branch, original Issue, fork Issue, existing publication receipt or draft.
 
 ## Existing work / overlap
-Current source-backed native path:
-- TeamAgent resources are versioned and contain Provider, Model, Role, Protocol, Users, Managers, repository/node scope, skills and capabilities.
-- SaveTeamResource requires HumanPrincipal. A human TeamAgent manager may update model/instructions/skills, but cannot change Users, Managers, repositories, nodes, provider, role, protocol, disabled state or capabilities; project admins own those grant/placement boundaries.
-- A configured ServicePrincipal may be a non-guest ProjectMember and a TeamAgent User. TeamResources exposes only its permitted TeamAgent refs and redacts instructions/users/managers. It cannot write TeamAgent resources.
-- QueueIssueDispatch accepts an authorized project caller. TeamPlacement.Agent can select an explicit permitted TeamRef; role-only selection is deterministic and sorts available refs by name. Dispatch freeze binds TeamRef, Provider, Model, node, instance, role, required capabilities and selection reason.
-- ProjectInsights is available to authorized project members and exposes run, usage, failure and capacity evidence.
-- The current path therefore supports per-dispatch selection among pre-authorized models. This is task-level placement, not by itself an outside-and-then S4 loop: no first-party policy/receipt binds external/future signal, adaptation options, chosen option, later dispatch and subsequent outcome.
-- The current qwenpaw-reference-design.md explicitly excludes in-run automatic model switching and defers a read-only advisor until demand is demonstrated. This proposal is optional and future-dispatch-only.
-- No TeamAdaptationPolicy, S4 decision receipt or model-adaptation outcome-link contract was found in the current Go source.
-- Bounded publication discovery on 2026-12-02 found no matching original Issue/PR or prior OpenSiro publication and no search errors. Archive ledgers at 5e641ec9401b40800080791b2e490491522b1734 were CHECKED_BOUNDED; historical inventory is incomplete and this is not global novelty proof.
+Historical proposal at [prior canonical receipt](https://github.com/opensiro-contributions/agent-task-orchestrator/blob/b86b5a25e53a0cbd8336f9b78b17c50871da97af/.opensiro/issues/team-model-adaptation-20261202/roadmap.md), prior [Human](https://github.com/opensiro-contributions/agent-task-orchestrator/blob/b86b5a25e53a0cbd8336f9b78b17c50871da97af/.opensiro/issues/team-model-adaptation-20261202/issue.md) and [AI](https://github.com/opensiro-contributions/agent-task-orchestrator/blob/b86b5a25e53a0cbd8336f9b78b17c50871da97af/.opensiro/issues/team-model-adaptation-20261202/constructor-sufficiency.md). Existing original [Issue](https://github.com/Aias00/agent-task-orchestrator/issues/1) is open at readback on 2026-12-08. [Maintainer feedback](https://github.com/Aias00/agent-task-orchestrator/issues/1#issuecomment-7434787373): Maintainer asks for small external-controller pilot and evidence, with narrower grant/revocation as possible future native improvement. Historical publication/drafts are immutable evidence, not the current proposal. Current Index re-review https://github.com/opensiro/vsm-harness-index/issues/3912, merged PR https://github.com/opensiro/vsm-harness-index/pull/3915.
 
-- The new [provider quota recovery](https://github.com/Aias00/agent-task-orchestrator/blob/c9bbd8263a77c9bb7f14e02f27b96da9329e53c4/internal/provider/quota.go) requires the same account/provider/model binding for resumption; it is not prospective selection among models for later tasks.
-
-## Parallel contribution-on-top review
-- Evaluation object: Optional S4 policy and receipt for evidence-backed adaptation of future TeamAgent dispatches.
-- Existing-work overlap: Human-managed versioned resources, ServicePrincipal-scoped per-dispatch TeamRef selection, deterministic role-based placement, frozen model binding, and generic ProjectInsights.
-- Our on-top contribution: A first-party S4-specific policy/decision/outcome contract. It does not add ServicePrincipal resource-write access or replace current TeamAgent placement.
-- Incremental benefit: HYPOTHETICAL improved traceability and less repeated manager intervention when external model/provider conditions or future task requirements change; no measured benefit.
-- Decision scope: One project, finite admin-approved TeamAgent refs/models, future dispatches only, no mutation of TeamAgent resources or S5 grants.
+Existing authorized ServicePrincipal can select a permitted TeamRef, freeze provider/model and dispatch. Human-only resource changes and deterministic role selection remain P. Maintainer proposes external controller pilot first and a possible narrow revocable grant; no claim of native autonomous S4.
 
 ## Function ownership
-- S1 disposition: A; runtime worker/executor, no target.
-- S2 disposition: C; parent coordination/conflict repair, no target.
-- S3 disposition: C(P); current control and parent/operator modes, no target.
-- S3* disposition: A; independent read-only review and checks, no target.
-- S4 disposition: P; human manager/admin owns future adaptation decisions today. Target is an additive C constructor, not replacement of P.
-- S5 disposition: P; human project administrator and protected workspace owner retain identity/grant authority.
-- Mode rationale: TeamPlacement can choose an already authorized agent for a task, but it does not supply the prospective external model, adaptation options and linked feedback loop required for S4. If the proposed C mode is added while human adaptation remains, the resulting state should be C(P).
+- S1 disposition: A; Configured worker executes coding; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S2 disposition: C; Conflict receipt and composable controller resolution; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S3 disposition: C(P); Controller and fenced human parent control; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S3* disposition: A; Independent reviewer receives diff and returns rework; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+- S4 disposition: P; Human manager/admin owns resource revision; deterministic placement; P0 — selected hypothesis
+- S5 disposition: P; Human admin grants and latest dispatch authorization; NO_TARGET — existing A/C or scoped parent/bounded absence; no new target in this reconciliation
+
+## Parallel contribution-on-top review
+- Evaluation object: Compare manual/deterministic placement against a pilot reacting to a future provider change; trace chosen revision to dispatched task and outcome, reject stale or revoked grant.
+- Existing-work overlap: Existing authorized ServicePrincipal can select a permitted TeamRef, freeze provider/model and dispatch. Human-only resource changes and deterministic role selection remain P. Maintainer proposes external controller pilot first and a possible narrow revocable grant; no claim of native autonomous S4.
+- Our on-top contribution: Optional native prospective decision receipt with explicit authorized alternatives and future dispatch/result correlation; preserve existing human resource and grant ownership.
+- Incremental benefit: HYPOTHETICAL: scoped future decision and returned evidence rather than manual transfer; compare native baseline first.
+- Decision scope: Existing case only; construction sufficiency, not product adoption or new outreach.
 
 ## Capability priority
-- Priority rationale: S4 has a concrete future capability seam and a source-backed parent mode. The existing dispatch API is not misrepresented as an S4 adaptation loop; the proposed contribution is limited to policy/decision/outcome correlation.
-- P0: Optional TeamAdaptationPolicy, decision receipt, future dispatch binding and outcome link.
-- P1 dependencies: Admin-owned finite TeamAgent allowlist; current resource/grant/model qualification checks; immutable policy and decision revisions; stale/revoked rejection; future-only dispatch binding; outcome attribution.
-- P2 optional: NONE.
-
-## Implementation options
-Reuse existing ServicePrincipal authentication, ProjectMember membership, TeamAgent.Users grants, TeamResources, TeamPlacement, QueueIssueDispatch, frozen BoundTeamAgent and ProjectInsights. Do not add a non-human SaveTeamResource operation.
-- Human project admin defines an opt-in policy and finite allowlist of existing TeamAgent refs/models, repository scope and future-dispatch conditions.
-- Developer composes the autonomous adaptation actor that observes external/future signals and historical task/run evidence, develops options and chooses only within the allowlist.
-- A first-party decision receipt records signal/evidence references, option set, chosen TeamRef/model/revision, policy revision, rationale and intended future dispatch.
-- Dispatch revalidates current grants, TeamAgent revision, provider/model support, repository, role and node capability; it freezes the exact selection.
-- A later receipt links task/run/check/review/acceptance and available usage/cost/latency evidence to the adaptation decision.
-- No actor or no valid evidence means the current human/manual path remains. Stale, revoked, unsupported or out-of-scope choices fail closed. Active and pinned work is unchanged.
-- Alternative: external controller uses existing APIs and stores its own decision history; if sufficient, prefer a documentation/example contribution or no product change.
-
-## Specification and domain alternatives
-No Profile/Skills change indicated. Preserve the accepted historical assessment and use current Profile 0.2.4 / Skills 0.3.9 semantics for the source-relevance check. No domain fork or implementation requested.
-
-## Cost experiment
-- Cost status: NOT_MEASURED
-- Compare human manager selection, deterministic role-based selection, and a composed controller across matched synthetic future tasks and qualified model options.
-- Measure task acceptance/quality, failure rate, cost, latency, selection accuracy, time to adapt, human interventions, false selections and policy/receipt overhead.
-
-## Delivery and publication
+- Priority rationale: Existing assessed S1/S2/S3/S3* paths and legitimate parent or out-of-scope S5 remain unchanged. S4 has an original-specific prospective choice/return seam distinct from present task routing. Retain only the previously scoped S4 hypothesis; do not infer other missing functions.
+- Target transition: S4=P -> S4=C(P)
+- Parent mode witness: Human manager/admin owns resource revision; deterministic placement. Preserve owner-selected, current native authority and separate mode; no forced delegated adoption.
+- P0: Optional native prospective decision receipt with explicit authorized alternatives and future dispatch/result correlation; preserve existing human resource and grant ownership.
+- P1 dependencies: Pilot external controller first using exact allowed TeamRef, signal/options/rationale, stable request key, accepted dispatch receipt and actual linked outcome. Add only missing native decision and return/authority link if pilot exposes it; do not grant resource write.
+- P2 optional: NONE
+- Proposed C construction: Optional native prospective decision receipt with explicit authorized alternatives and future dispatch/result correlation; preserve existing human resource and grant ownership. Pilot external controller first using exact allowed TeamRef, signal/options/rationale, stable request key, accepted dispatch receipt and actual linked outcome. Add only missing native decision and return/authority link if pilot exposes it; do not grant resource write.
+- C sufficiency falsifier: Existing permitted APIs plus external record already close the function equivalently, or native addition cannot preserve scoped grant/receipt and later outcome linkage.
 - Scenario basis: HYPOTHETICAL
 - Proposal-stage decision: GO
 - Research disposition: NEEDS_EVIDENCE
-- Proposed validation: Native Go synthetic fixture with two distinct qualified TeamAgent refs; external model/provider/task signal change; controller selection; exact future dispatch freeze; linked run/check/review/acceptance outcome; and a second adaptation cycle. Negative cases: no actor, no signal, single option, unqualified model, stale resource, revoked User grant, changed policy, unsupported node, attempted resource/grant mutation, and already frozen task. Compare against manual and deterministic alternatives. Go tests NOT_RUN.
+- Proposed validation: Compare manual/deterministic placement against a pilot reacting to a future provider change; trace chosen revision to dispatched task and outcome, reject stale or revoked grant.
 - Validation state: NOT_RUN
-- Proposal falsifier: Existing APIs already provide a durable S4 loop; no demand; outcome linkage is unreliable; no improvement over manual/deterministic alternatives; or the proposed contract requires widening S5 or active-task authority.
+- Proposal falsifier: Existing permitted APIs plus external record already close the function equivalently, or native addition cannot preserve scoped grant/receipt and later outcome linkage.
+
+## Implementation options
+Pilot external controller first using exact allowed TeamRef, signal/options/rationale, stable request key, accepted dispatch receipt and actual linked outcome. Add only missing native decision and return/authority link if pilot exposes it; do not grant resource write.
+
+## Specification and domain alternatives
+Reuse current native path before any additional constructor. No new Profile/Skills issue or domain fork warranted by this synchronization.
+
+## Cost experiment
+- Cost status: NOT_MEASURED
+Native and proposed options must be compared on the same task; no measured cost reduction.
+
+## Delivery and publication
 - Result: NEEDS_EVIDENCE
 - External issue: DRAFT — NOT PUBLISHED
-- Next action: Complete authenticated history reconciliation and exact title/body validation; then present the complete Issue for separate owner approval. Do not POST before that approval.
-
-- Publication review source HEAD: c9bbd8263a77c9bb7f14e02f27b96da9329e53c4
-- Publication review action: original_issue
-- Publication review destination: https://github.com/Aias00/agent-task-orchestrator
-- Publication review title SHA256: 9189f078c3bd48592b9ece62af5f2895413aa39c5aa480071fa6a40274b178a4
-- Publication review body SHA256: e229d144b817f5cb1aee16cba82dd1628f5d1f6802c96622ed7b06dc4edc05c6
-- Publication review history SHA256: a5d5094bcaa344430c412e9844048a382fadaca75ef82fc55d6f55feea533b42
-- Publication review resolution: NEW_DISTINCT_OUTCOME
-- Publication review rationale: Authenticated bounded fork/archive/native search found no matching Issue/PR or prior publication and no search errors; named archive ledgers were checked but historical inventory is not exhaustive. Current source review distinguishes per-dispatch TeamAgent selection from an S4 external/future adaptation loop; the subsequent 15 commits do not change those seams; quota recovery preserves the existing model binding. Exact title/body and current source HEAD are bound separately. No global novelty or measured-benefit claim.
+- Prior published original: https://github.com/Aias00/agent-task-orchestrator/issues/1 (open); earlier exact payload and events unchanged. DRAFT refers only to this new research revision; no new external action.
+- Next action: Prepare a bounded native experiment only when separately authorized; no new outreach or code in this synchronization. Pilot external controller first using exact allowed TeamRef, signal/options/rationale, stable request key, accepted dispatch receipt and actual linked outcome. Add only missing native decision and return/authority link if pilot exposes it; do not grant resource write.

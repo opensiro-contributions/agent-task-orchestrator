@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-08T161506Z--assessment-roadmap-sync",
+  "recorded_at": "2026-12-08T16:15:06Z",
+  "actor": "OpenSiro roadmap executor (AI-assisted)",
+  "kind": "DECISION",
+  "case_id": "team-model-adaptation-20261202",
+  "decision": "GO / NEEDS_EVIDENCE; accepted assessment reconciled; no external publication",
+  "evidence_urls": [
+    "https://github.com/opensiro/vsm-harness-index/blob/ac52a10a90a6a2cecc60ca17ada0c6c9d219a124/assessments/at/ato.md",
+    "https://github.com/opensiro/vsm-harness-index/pull/3915",
+    "https://github.com/Aias00/agent-task-orchestrator/issues/1#issuecomment-7434787373",
+    "https://github.com/Aias00/agent-task-orchestrator/commit/44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5",
+    "https://github.com/opensiro-contributions/agent-task-orchestrator/blob/b86b5a25e53a0cbd8336f9b78b17c50871da97af/.opensiro/issues/team-model-adaptation-20261202/roadmap.md"
+  ],
+  "next_action": "Prepare a bounded native experiment only when separately authorized; no new outreach or code in this synchronization. Pilot external controller first using exact allowed TeamRef, signal/options/rationale, stable request key, accepted dispatch receipt and actual linked outcome. Add only missing native decision and return/authority link if pilot exposes it; do not grant resource write."
+}
